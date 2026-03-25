@@ -1,5 +1,5 @@
 #include "../includes.h"
-
+//https://leetcode.cn/problems/find-all-anagrams-in-a-string/
 class Solution1 {//第一次写的，超时了
 public:
     vector<int> findAnagrams(string s, string p) {
